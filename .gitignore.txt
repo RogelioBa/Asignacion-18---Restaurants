@@ -1,0 +1,11 @@
+# Archivos compilados
+*.class
+*.log
+
+# Carpetas de construcción de Maven/Ant
+target/
+build/
+dist/
+
+# Configuraciones privadas de NetBeans que no se deben compartir
+nbproject/private/
